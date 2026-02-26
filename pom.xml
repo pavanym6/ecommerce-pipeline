@@ -64,11 +64,11 @@
   <distributionManagement>
     <repository>
       <id>maven-releases</id>
-      <url>http:http://3.88.177.103:8081/repository/maven-releases/</url>   #edited here
+      <url>http://3.86.242.237:8081/repository/maven-releases//</url>   #edited here
     </repository>
     <snapshotRepository>
       <id>maven-snapshots</id>
-      <url>http://3.88.177.103:8081/repository/maven-snapshots/</url>  #edited here
+      <url>http://3.86.242.237:8081/repository/maven-snapshots/</url>  #edited here
     </snapshotRepository>
   </distributionManagement>
 
